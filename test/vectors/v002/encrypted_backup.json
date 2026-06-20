@@ -1,0 +1,60 @@
+[
+  {
+    "content": "00",
+    "derivation_paths": [],
+    "description": "single key, no paths, None",
+    "encryption": 1,
+    "expected": "42454201000152e3b41f1e01c7ed4eb3464cb36bd401538002b20402876e3e7e5be720ae189001040404040404040404040404125f8a234748fe5d2f956fd38fdfd0c036452c",
+    "keys": [
+      "02e6642fd69bd211f93f7f1f36ca51a26a5290eb2dd1b0d8279a87bb0d480c8443"
+    ],
+    "nonce": "040404040404040404040404",
+    "plaintext": "00",
+    "version": 1
+  },
+  {
+    "content": "02017c",
+    "derivation_paths": [],
+    "description": "two keys (unsorted), no paths, Bip380",
+    "encryption": 1,
+    "expected": "424542010002af0551aea6c8caa35cdf87909d9a01e4f0f8a68117072016f97c94088f5b70e7c404cec9efb2fc463dc54f9cd8be6387acccc5b13c9f2dc912cff447ea110f7b01a1b2c3d4e5f607080910a1b2179c798c95d225d5cdcf3a7708e7025d32fce458e4e82877",
+    "keys": [
+      "0384526253c27c7aef56c7b71a5cd25bebb66dddda437826defc5b2568bde81f07",
+      "02e6642fd69bd211f93f7f1f36ca51a26a5290eb2dd1b0d8279a87bb0d480c8443"
+    ],
+    "nonce": "a1b2c3d4e5f607080910a1b2",
+    "plaintext": "74657374",
+    "version": 1
+  },
+  {
+    "content": "020149",
+    "derivation_paths": [
+      "48'/1'/0'/2'",
+      "0/1h/2/3h"
+    ],
+    "description": "single key, with derivation paths, Bip329",
+    "encryption": 1,
+    "expected": "4245420102040000000080000001000000028000000304800000308000000180000000800000020152e3b41f1e01c7ed4eb3464cb36bd401538002b20402876e3e7e5be720ae1890012a2a2a2a2a2a2a2a2a2a2a2a1e40a3edbab9588672c904f1202f8d9f810f873140c0735667ac14ba0112e8",
+    "keys": [
+      "02e6642fd69bd211f93f7f1f36ca51a26a5290eb2dd1b0d8279a87bb0d480c8443"
+    ],
+    "nonce": "2a2a2a2a2a2a2a2a2a2a2a2a",
+    "plaintext": "6c6162656c732d64617461",
+    "version": 1
+  },
+  {
+    "content": "02017c",
+    "derivation_paths": [
+      "48'/1'/0'/2'"
+    ],
+    "description": "descriptor descr_1 via high-level API (Liana export flow)",
+    "descriptor": "wsh(or_d(pk([58b7f8dc/48'/1'/0'/2']tpubDEPBvXvhta3pjVaKokqC3eeMQnszj9ehFaA2zD5nSdkaccwGAizu8jVB2NeSpvmP2P52MBoZvNCixqXRJnTyXx51FQzARR63tjxQSyP3Btw/<0;1>/*),and_v(v:pkh([58b7f8dc/48'/1'/0'/2']tpubDEPBvXvhta3pjVaKokqC3eeMQnszj9ehFaA2zD5nSdkaccwGAizu8jVB2NeSpvmP2P52MBoZvNCixqXRJnTyXx51FQzARR63tjxQSyP3Btw/<2;3>/*),older(52596))))#pggrcdd0",
+    "encryption": 1,
+    "expected": "424542010104800000308000000180000000800000020102100fb8fe82592a6d473d05c109585445084c0bd5be3f5f324ab945927d7db601070707070707070707070707fd630185819c8c17f6461e6a042a5977a18fd7db67427598c81acddd0dcbdda28389f80ae35bfe8c3f819ab60574eb37cccba3d5459a3ec1838e978acc95af29cba0b646523586a48d1e2cec7a3e0a6302da3634ba737fa8019f3ccd2535776c089f1b11fcca8cd05f951379f1883663712d2b8dedb8b30723d864aeebef1094286bd65fe4001269161336f6c73763506372e62da5cb172da3a4437a57b197daa07770d1fd40911385d1e9b3c9d50319987ea128d734f36ea6b712cbded32c95903bbcd736cf38de48bdf9a3e4f08b529a01f6bf001de08397bee27ad46de3be5e9091ca9ee95e1c164616f0416a58729320ccb30aeff3691b11e861c17c166d75360b5d1bdcf54d15e18a16760df8d04d4d944d5d01e3f0c84118f0dcdf49d4cdc2cf9da0b7388e8cb3b78987c2d310595e48d6d41821818ededdbf82aee7639758b044a538dadb9c5a3ae13334742fd70bdabc6e2a3b6b8de13e77f20c1f666c3a266b2601",
+    "keys": [
+      "03ebd252ca0877aae09b9d058219682775aa3cbcd049c12f07832f2cf6a3b51708"
+    ],
+    "nonce": "070707070707070707070707",
+    "version": 1
+  }
+]

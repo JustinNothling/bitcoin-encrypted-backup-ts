@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# Rust harness build artifacts
+rust-harness/**/target/
+rust-harness/**/Cargo.lock
+
+# Generated golden vectors are committed; keep them. Ignore scratch only.
+*.scratch
+
+# Local-only upstream Rust source (kept for provenance; pinned commits are
+# documented in FORMAT.md). Not redistributed.
+reference/

@@ -1,0 +1,16 @@
+[
+  {
+    "ciphertext": "c0ae5f3e6f609000697cc7c8de2b30ce8817ca44fa",
+    "description": "short plaintext, zero secret",
+    "nonce": "000102030405060708090a0b",
+    "plaintext": "48656c6c6f",
+    "secret": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+    "ciphertext": "5f469a5bd9c5d4ce83ffa1b16316ddc4ec",
+    "description": "single byte plaintext",
+    "nonce": "a1b2c3d4e5f607080910a1b2",
+    "plaintext": "00",
+    "secret": "2bb80d537b1da3e38bd30361aa855686bde0eacd7162fef6a25fe97bf527a25b"
+  }
+]

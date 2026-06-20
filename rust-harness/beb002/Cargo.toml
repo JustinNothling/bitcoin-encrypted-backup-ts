@@ -1,0 +1,18 @@
+[package]
+name = "beb002-harness"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Pinned to the EXACT crate the shipping Liana links (crates.io 0.0.2,
+# checksum f4e7cfd72b4e1eac651e2908660e90e65b729052bfd5d4004395a402c3e655cc).
+# Built WITHOUT the `rand` feature so encrypt() takes an explicit nonce and the
+# output is deterministic (byte-for-byte comparable against the JS port).
+[dependencies]
+bitcoin-encrypted-backup = { version = "=0.0.2", default-features = false, features = ["miniscript_12_0"] }
+serde_json = "1"
+hex = "0.4"
+
+[[bin]]
+name = "harness"
+path = "src/main.rs"
