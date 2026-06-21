@@ -3,6 +3,9 @@ dist/
 *.tsbuildinfo
 coverage/
 
+# npm pack output
+*.tgz
+
 # Rust harness build artifacts
 rust-harness/**/target/
 rust-harness/**/Cargo.lock

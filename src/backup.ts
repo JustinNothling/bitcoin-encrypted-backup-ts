@@ -7,7 +7,7 @@
  * auto-detected from the MAGIC so any .bed can be read regardless of config.
  */
 import { base64 } from "@scure/base";
-import { asBytes, utf8ToBytes, hexToBytes } from "./bytes.js";
+import { asBytes, utf8ToBytes, hexToBytes, decodeUtf8Strict } from "./bytes.js";
 import { err } from "./errors.js";
 import { type Content } from "./content.js";
 import {
@@ -241,7 +241,7 @@ export class EncryptedBackup {
         if (content.bip === 380) {
           let descriptor: string;
           try {
-            descriptor = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+            descriptor = decodeUtf8Strict(bytes);
           } catch {
             throw err("Utf8");
           }
